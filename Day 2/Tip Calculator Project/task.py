@@ -7,5 +7,6 @@ total_bill =  bill_with_tip
 print(f"The total bill is: {total_bill}")
 bill_per_Person = total_bill/people
 print(f"Each person should pay: {bill_per_Person:.1f}")
+# pushing on github
 
 
