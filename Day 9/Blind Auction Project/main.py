@@ -15,8 +15,8 @@ while should_continue:
     if more_bidders == "yes":
         print("\n" * 100)
     elif more_bidders == "no":
+        print("\n" * 100)
         should_continue = False
-
 
 def find_winner(bidder):
     highest_bid = 0
@@ -29,6 +29,7 @@ def find_winner(bidder):
             highest_bid = bid_amount
             winner = bidder_name
     print(f"The winner is {winner} with a bid amount of  ${highest_bid}")
+
 find_winner(bidders)
 
 
